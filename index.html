@@ -137,6 +137,7 @@
     <h3>What gets sent</h3>
     <div class="rr"><span>9 AM attendance</span><span id="r-a9">0</span></div>
     <div class="rr"><span>10:30 AM attendance</span><span id="r-a1030">0</span></div>
+    <div class="rr rr-total"><span>Combined attendance</span><span id="r-atot">0</span></div>
     <div class="rr"><span>9 AM devices</span><span id="r-d9">0</span></div>
     <div class="rr"><span>10:30 AM devices</span><span id="r-d1030">0</span></div>
   </div>
@@ -245,6 +246,7 @@
     $("tot-all").textContent=t.Attend9+t.Attend1030;
     $("r-a9").textContent=t.Attend9;
     $("r-a1030").textContent=t.Attend1030;
+    $("r-atot").textContent=t.Attend9+t.Attend1030;
     $("r-d9").textContent=t.Dev9;
     $("r-d1030").textContent=t.Dev1030;
   }
